@@ -18,7 +18,7 @@
             Console.WriteLine(a < b); // False
             Console.WriteLine(!(a != b)); // False
 
-            Console.WriteLine(a > b && a > c);
+            Console.WriteLine(a > b && a > c); // True
 
         }
     }
