@@ -19,7 +19,7 @@
 
             var methodName = "Express";
             var shippintMethod = (ShippingMethod)Enum.Parse(typeof(ShippingMethod) , methodName);
-            Console.WriteLine(shippintMethod);
+            Console.WriteLine(shippintMethod); // Express
         }
     }
 }
