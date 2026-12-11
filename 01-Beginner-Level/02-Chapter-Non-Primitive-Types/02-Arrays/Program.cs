@@ -19,10 +19,6 @@
 
             var names = new string[3] {"Amir" , "Ava" , "Jeri" };
 
-            var firstName = "Amir";
-            var name = string.Format("My first name is {0}", firstName);
-            Console.WriteLine(name);
-
         }
     }
 }
