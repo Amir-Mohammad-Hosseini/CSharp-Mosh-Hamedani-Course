@@ -29,7 +29,7 @@
 
             var person = new Person { Age = 21 };
             MakeOld(person);
-            Console.WriteLine(person.Age);
+            Console.WriteLine(person.Age); // 31
         }
 
         public static void Increment(int number)
