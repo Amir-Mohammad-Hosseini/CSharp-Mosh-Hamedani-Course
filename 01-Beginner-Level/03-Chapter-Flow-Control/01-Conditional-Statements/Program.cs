@@ -32,6 +32,21 @@
 
             price = (isoldCustomer) ? 19.95f : 29.95f;
             Console.WriteLine(price);
+
+
+            var season = Season.Autumn;
+            switch (season)
+            {
+                case Season.Autumn:
+                    Console.WriteLine("It's autumn and a beautiful season.");
+                    break;
+                case Season.Spring:
+                    Console.WriteLine("It's time to watch the flowers.");
+                    break;
+                default:
+                    Console.WriteLine("It's a beautiful season.");
+                    break;
+            }
         }
     }
 }
