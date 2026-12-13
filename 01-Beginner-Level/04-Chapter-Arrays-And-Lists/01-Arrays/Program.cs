@@ -6,7 +6,7 @@
         {
             var numbers = new int[6] { 7, 18, 19, 21, 15, 98 };
 
-            // Length
+            // Length --> static method
             Console.WriteLine(numbers.Length);
 
             // IndexOf()
