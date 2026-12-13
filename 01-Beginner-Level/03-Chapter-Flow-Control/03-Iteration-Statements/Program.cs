@@ -66,14 +66,15 @@
             Console.WriteLine((char) limitedRandom);
 
             // =============== Random class Exercise ===============
-            var buffer = new char[10];
-            for (var j = 0; j < 10; j++)
+            const int passwordLength = 10;
+            var buffer = new char[passwordLength];
+            for (var j = 0; j < passwordLength; j++)
             {
                 var randomNumber = new Random();
                 var randomChar = (char) ('a' +randomNumber.Next(0, 26));
                 buffer[j] = randomChar;
             }
-            var randomString = String.Join("", buffer);
+            var randomString = new string(buffer);
             Console.WriteLine(randomString);
         }
     }
