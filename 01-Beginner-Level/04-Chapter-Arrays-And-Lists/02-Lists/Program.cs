@@ -44,10 +44,6 @@
             numbers.Clear();
             Console.WriteLine("\n");
             Console.WriteLine("Count after clear is: " + numbers.Count);
-            foreach (var number in numbers)
-            {
-                Console.Write(numbers + ", ");
-            }
         }
       }
 }
