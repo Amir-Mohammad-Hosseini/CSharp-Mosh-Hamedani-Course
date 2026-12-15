@@ -130,11 +130,11 @@
 
         static void Main(string[] args)
         {
-            //Exercise1();
-            //Exercise2();
-            //Exercise3();
+            Exercise1();
+            Exercise2();
+            Exercise3();
             Exercice4();
-            //Exercise5();
+            Exercise5();
         }
     }
 }
