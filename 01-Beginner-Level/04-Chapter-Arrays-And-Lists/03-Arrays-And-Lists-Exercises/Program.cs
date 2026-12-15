@@ -133,7 +133,11 @@
             Exercise1();
             Exercise2();
             Exercise3();
+<<<<<<< HEAD
             Exercise4();
+=======
+            Exercice4();
+>>>>>>> bcc0442cf6224a19f241fce01a665e900b989b82
             Exercise5();
         }
     }
