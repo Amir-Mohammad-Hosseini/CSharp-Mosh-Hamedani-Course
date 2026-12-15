@@ -65,7 +65,7 @@
             Console.WriteLine(String.Join(", ", numbers));
         }
 
-        static void Exercice4()
+        static void Exercise4()
         {
             var numbers = new List<int>();
             var uniqueNumbers = new List<int>();
@@ -130,11 +130,11 @@
 
         static void Main(string[] args)
         {
-            //Exercise1();
-            //Exercise2();
-            //Exercise3();
-            Exercice4();
-            //Exercise5();
+            Exercise1();
+            Exercise2();
+            Exercise3();
+            Exercise4();
+            Exercise5();
         }
     }
 }
