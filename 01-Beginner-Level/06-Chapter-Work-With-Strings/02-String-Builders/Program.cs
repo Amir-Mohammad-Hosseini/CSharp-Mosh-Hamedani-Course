@@ -5,13 +5,17 @@ namespace StringBuilders
     {
         static void Main(string[] args)
         {
-            var builder = new StringBuilder();
-            builder.Append('-', 10);
-            builder.AppendLine();
-            builder.Append("Header");
-            builder.AppendLine();
-            builder.Append('-', 10);
-            builder.AppendLine();
+            var builder = new StringBuilder("Hello World");
+            Console.WriteLine(builder);
+            builder.Clear();
+
+            builder
+            .Append('-', 10)
+            .AppendLine()
+            .Append("Header")
+            .AppendLine()
+            .Append('-', 10)
+            .AppendLine(); // Method chaining
 
             Console.WriteLine(builder);
 
@@ -21,8 +25,10 @@ namespace StringBuilders
             builder.Remove(0, 10);
             Console.WriteLine(builder);
 
-            builder.Insert(0 , new string('-' , 10));
+            builder.Insert(0, new string('-', 10));
             Console.WriteLine(builder);
+
+            Console.WriteLine("First Char: " + builder[0]);
         }
     }
 }
