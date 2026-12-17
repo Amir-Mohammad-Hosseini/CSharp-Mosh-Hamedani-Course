@@ -18,6 +18,12 @@
             {
                 Console.WriteLine(directory);
             }
+
+            Directory.Exists("...");
+
+            var directoreInfo = new DirectoryInfo(path1);
+            directoreInfo.GetFiles();
+            directoreInfo.GetDirectories();
         }
     }
 }
