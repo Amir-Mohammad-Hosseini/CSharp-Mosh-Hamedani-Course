@@ -2,13 +2,16 @@
 {
     class Person
     {
-        public Person(DateTime birthdate)
-        {
-            Birthdate = birthdate;
-        }
+        public string Name { get; set; }
+        public string UserName { get; set; }
         public DateTime Birthdate
         {
             get; private set;
+        }
+
+        public Person(DateTime birthdate)
+        {
+            Birthdate = birthdate;
         }
         public int Age
         {
