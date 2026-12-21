@@ -22,7 +22,6 @@ namespace ExerciseStopwatchProject
                 stopWatch.Start();
 
                 await Task.Delay(2000);
-                Console.WriteLine("Duration: " + stopWatch.Duration.TotalSeconds);
 
                 stopWatch.Stop();
 
