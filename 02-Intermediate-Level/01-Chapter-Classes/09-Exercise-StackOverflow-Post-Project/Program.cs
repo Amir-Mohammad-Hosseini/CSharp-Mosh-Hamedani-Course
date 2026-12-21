@@ -10,17 +10,17 @@
             Console.WriteLine(@$"{post.Title}
 {post.Description}
 {post.CreatedDate}");
-            
-                        post.VoteDown();
-            
-                        post.VoteUp();
-                        post.VoteUp();
-                        post.VoteUp();
-                        post.VoteUp();
-                        post.VoteUp();
-            
-                        post.VoteDown();
-                        post.VoteDown();
+
+            post.VoteDown();
+
+            post.VoteUp();
+            post.VoteUp();
+            post.VoteUp();
+            post.VoteUp();
+            post.VoteUp();
+
+            post.VoteDown();
+            post.VoteDown();
 
             post.VoteUp();
             post.VoteUp();
