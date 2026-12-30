@@ -8,6 +8,10 @@
             var shortedPost = post.Shorten(5);
 
             Console.WriteLine(shortedPost);
+
+            IEnumerable<int> numbers = new List<int>() { 20 , 70 , 43 , 55};
+            var max = numbers.Max();
+            Console.WriteLine(max);
         }
     }
 }
