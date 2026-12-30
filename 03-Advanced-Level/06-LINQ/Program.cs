@@ -64,6 +64,9 @@
 
             var cheapestBookPrice = books.Min(book => book.Price);
             Console.WriteLine(cheapestBookPrice);
+
+            var totalPrice = books.Sum(book => book.Price);
+            Console.WriteLine(totalPrice);
         }
     }
 }
